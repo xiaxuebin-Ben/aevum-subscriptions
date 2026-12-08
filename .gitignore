@@ -1,0 +1,32 @@
+# dependencies
+node_modules/
+.pnpm-store/
+
+# build outputs
+contracts/out/
+contracts/cache/
+contracts/broadcast/
+web/.next/
+web/out/
+keeper/dist/
+
+# env / secrets — NEVER commit keys or keystores
+.env
+.env.local
+*.env
+web/.env.local
+examples/.env
+keeper/.env
+*.keystore
+keystore/
+**/*.pem
+**/*.key
+
+# foundry
+*.pcap
+
+# os
+.DS_Store
+
+# tsc build info
+*.tsbuildinfo
