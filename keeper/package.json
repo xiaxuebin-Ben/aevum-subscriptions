@@ -1,0 +1,22 @@
+{
+  "dependencies": {
+    "@aevum-kit/aevum": "workspace:*",
+    "viem": "^2.57.0"
+  },
+  "description": "Keeper bot for Aevum Subscriptions: collects due tUSD8 subscription payments on Aevum testnet.",
+  "devDependencies": {
+    "tsx": "^4.23.15",
+    "typescript": "^5.9.3",
+    "@types/node": "^22.10.0"
+  },
+  "license": "MIT",
+  "name": "aevum-subscriptions-keeper",
+  "private": true,
+  "scripts": {
+    "dry-run": "tsx run.ts --dry-run",
+    "start": "tsx run.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "type": "module",
+  "version": "0.1.0"
+}
